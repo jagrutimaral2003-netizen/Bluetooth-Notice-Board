@@ -1,0 +1,49 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Project:</h2>
+D:\BLUETOOTH BASED DIGITAL NOTICE\BLUETOOTH BASED DIGITAL NOTICE.uvproj
+Project File Date:  06/30/2026
+
+<h2>Output:</h2>
+Rebuild target 'Target 1'
+assembling Startup.s...
+compiling 74LS164.c...
+defines.h(45): warning:  #1-D: last line of file ends without a newline
+                                
+compiling delays.c...
+compiling dml.c...
+defines.h(45): warning:  #1-D: last line of file ends without a newline
+                                
+dml.c: 1 warning, 0 errors
+compiling main.c...
+defines.h(45): warning:  #1-D: last line of file ends without a newline
+                                
+main.c(67): warning:  #223-D: function "strstr" declared implicitly
+                if(strstr((unsigned char*)buff,PASSWORD))
+main.c(69): warning:  #223-D: function "memset" declared implicitly
+                                        memset(dispMsg,'\0',64);
+main.c(70): warning:  #223-D: function "strlen" declared implicitly
+                                        i2c_eeprom_page_write(0x50,0x10,(unsigned char *)buff+5,strlen((const char *)buff+5));
+main.c(38): warning:  #177-D: variable "i" was declared but never referenced
+        unsigned char i=0,l;
+main.c: 5 warnings, 0 errors
+compiling uart.c...
+compiling i2c.c...
+compiling i2c_eeprom.c...
+i2c_eeprom.c(63): warning:  #1-D: last line of file ends without a newline
+  }
+i2c_eeprom.c: 1 warning, 0 errors
+linking...
+Program Size: Code=3480 RO-data=32 RW-data=772 ZI-data=1388  
+FromELF: creating hex file...
+".\BLUETOOTH BASED DIGITAL NOTICE.axf" - 0 Error(s), 8 Warning(s).
+</pre>
+</body>
+</html>
+ Undefined symbol memmset (referred from main.o).
+Not enough information to list image symbols.
+Finished: 1 information, 0 warning and 1 error messages.
+".\BLUETOOTH BASED DIGITAL NOTICE.axf" - 1 Error(s), 9 Warning(s).
+Target not created

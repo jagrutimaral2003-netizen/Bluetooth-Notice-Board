@@ -1,0 +1,46 @@
+Dependencies for Project 'BLUETOOTH BASED DIGITAL NOTICE', Target 'Target 1': (DO NOT MODIFY !)
+F (.\Startup.s)(0x532C14EA)(--cpu ARM7TDMI --pd "__EVAL SETA 1" -g --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Philips--list .\startup.lst --xref -o .\startup.o --depend .\startup.d)
+F (.\74LS164.c)(0x6A44BBB3)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Philips-o .\74ls164.o --omf_browse .\74ls164.crf --depend .\74ls164.d)
+I (defines.h)(0x6A4367C1)
+I (delays.h)(0x6A44C1E9)
+I (C:\Keil\ARM\Inc\Philips\LPC21xx.h)(0x532C1500)
+F (.\delays.c)(0x6A44C1D8)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Philips-o .\delays.o --omf_browse .\delays.crf --depend .\delays.d)
+I (C:\Keil\ARM\Inc\Philips\LPC21xx.H)(0x532C1500)
+F (.\dml.c)(0x6A44B601)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Philips-o .\dml.o --omf_browse .\dml.crf --depend .\dml.d)
+I (C:\Keil\ARM\Inc\Philips\LPC21xx.H)(0x532C1500)
+I (delays.h)(0x6A44C1E9)
+I (defines.h)(0x6A4367C1)
+I (74LS164.h)(0x6A438190)
+I (dml.h)(0x6A4381BD)
+F (.\main.c)(0x6A44F1FA)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Philips-o .\main.o --omf_browse .\main.crf --depend .\main.d)
+I (C:\Keil\ARM\Inc\Philips\LPC21xx.H)(0x532C1500)
+I (delays.h)(0x6A44C1E9)
+I (defines.h)(0x6A4367C1)
+I (74LS164.h)(0x6A438190)
+I (dml.h)(0x6A4381BD)
+I (uart.h)(0x6A44B4C5)
+I (i2c.h)(0x6A44D67E)
+I (types.h)(0x6A44D661)
+I (i2c_eeprom.h)(0x6A44D8A8)
+F (.\74LS164.h)(0x6A438190)()
+F (.\defines.h)(0x6A4367C1)()
+F (.\delays.h)(0x6A44C1E9)()
+F (.\dml.h)(0x6A4381BD)()
+F (.\uart.h)(0x6A44B4C5)()
+F (.\uart.c)(0x6A44BF61)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Philips-o .\uart.o --omf_browse .\uart.crf --depend .\uart.d)
+I (C:\Keil\ARM\Inc\Philips\LPC21xx.H)(0x532C1500)
+I (uart.h)(0x6A44B4C5)
+F (.\i2c.c)(0x6A44D6DF)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Philips-o .\i2c.o --omf_browse .\i2c.crf --depend .\i2c.d)
+I (C:\Keil\ARM\Inc\Philips\LPC21xx.h)(0x532C1500)
+I (types.h)(0x6A44D661)
+I (delays.h)(0x6A44C1E9)
+I (i2c_defines.h)(0x6A44D21C)
+F (.\i2c.h)(0x6A44D67E)()
+F (.\i2c_defines.h)(0x6A44D21C)()
+F (.\i2c_eeprom.h)(0x6A44D8A8)()
+F (.\i2c_eeprom.c)(0x6A44EE7C)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Philips-o .\i2c_eeprom.o --omf_browse .\i2c_eeprom.crf --depend .\i2c_eeprom.d)
+I (C:\Keil\ARM\Inc\Philips\LPC21xx.h)(0x532C1500)
+I (types.h)(0x6A44D661)
+I (i2c.h)(0x6A44D67E)
+I (delays.h)(0x6A44C1E9)
+F (.\types.h)(0x6A44D661)()

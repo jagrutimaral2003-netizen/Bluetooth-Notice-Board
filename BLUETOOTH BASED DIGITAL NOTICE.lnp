@@ -1,0 +1,13 @@
+--cpu ARM7TDMI
+".\startup.o"
+".\74ls164.o"
+".\delays.o"
+".\dml.o"
+".\main.o"
+".\uart.o"
+".\i2c.o"
+".\i2c_eeprom.o"
+--strict --scatter ".\BLUETOOTH BASED DIGITAL NOTICE.sct"
+--summary_stderr --info summarysizes --map --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list ".\BLUETOOTH BASED DIGITAL NOTICE.map" -o ".\BLUETOOTH BASED DIGITAL NOTICE.axf"
